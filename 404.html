@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Page not found | UniVibe</title>
+    <link rel="icon" type="image/svg+xml" href="/UniVibe/assets/logo.svg" />
+    <base href="/UniVibe/" />
+    <style>
+      *{box-sizing:border-box}
+      body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font-family:"DM Sans",Arial,sans-serif;color:#fff;overflow:hidden;
+        background:radial-gradient(700px 400px at 80% 10%,rgba(59,130,246,.35),transparent 70%),linear-gradient(160deg,#08183c,#0f2d6b 60%,#1d4ed8)}
+      .wrap{text-align:center;max-width:560px;position:relative;z-index:1}
+      .code{font:800 clamp(96px,20vw,180px)/1 "Manrope",Arial,sans-serif;letter-spacing:-6px;background:linear-gradient(180deg,#fff,#93c5fd);-webkit-background-clip:text;background-clip:text;color:transparent;animation:float 4s ease-in-out infinite}
+      h1{margin:6px 0 10px;font-size:28px}
+      p{color:#c9daff;line-height:1.7;margin:0 0 28px}
+      a{display:inline-block;padding:14px 26px;border-radius:14px;background:#fff;color:#1d4ed8;font-weight:800;text-decoration:none;margin:4px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+      a.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3)}
+      .orb{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.18)}
+      .o1{width:520px;height:520px;right:-160px;top:-180px}.o2{width:340px;height:340px;left:-120px;bottom:-120px}
+      @keyframes float{50%{transform:translateY(-12px)}}
+      @media(prefers-reduced-motion:reduce){.code{animation:none}}
+    </style>
+  </head>
+  <body>
+    <div class="orb o1"></div><div class="orb o2"></div>
+    <main class="wrap">
+      <div class="code">404</div>
+      <h1>This page wandered off campus.</h1>
+      <p>The page you are looking for does not exist or may have moved. Let's get you back to the good stuff.</p>
+      <a href="index.html">Back to home</a><a class="ghost" href="pages/events.html">Browse events</a>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+/* Home page only: the pill navbar floats over the hero image.
+   (The navbar itself is styled for all pages in shared.css.) */
+body.home-v3 .hero {
+  height: min(725px, 82vh);
+  min-height: 625px;
+  padding-top: 75px;
+  box-sizing: border-box;
+}
+/* Smaller "YOUR CAMPUS. YOUR COMMUNITY." tag */
+body.home-v3 .hero-kicker {
+  font-size: 9.5px;
+  padding: 6px 12px;
+  letter-spacing: 1.2px;
+}
+@media (max-width: 760px) {
+  body.home-v3 .hero {
+    padding-top: 110px;
+  }
+}
+/* Home page: wider content area, small side gutters */
+body.home-v3 .container {
+  width: min(1340px, calc(100% - 48px));
+}
+body.home-v3 .hero-content {
+  width: min(1340px, calc(100% - 48px));
+}
+body.home-v3 .promo-v2-shell {
+  width: min(1340px, calc(100% - 48px));
+}
+body.home-v3 .uv-upcoming .container {
+  width: min(1340px, calc(100% - 48px));
+}
+@media (max-width: 600px) {
+  body.home-v3 .container,
+  body.home-v3 .hero-content,
+  body.home-v3 .promo-v2-shell,
+  body.home-v3 .uv-upcoming .container {
+    width: calc(100% - 28px);
+  }
+}

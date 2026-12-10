@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Student Dashboard | UniVibe</title>
+    <link rel="stylesheet" href="../assets/css/shared.css?v=3">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+    <link rel="stylesheet" href="../assets/css/dashboard-pro.css?v=10" />
+      <link rel="icon" type="image/svg+xml" href="../assets/logo.svg" />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="stylesheet" href="../assets/css/fx.css?v=7" />
+    <link rel="stylesheet" href="../assets/css/dark.css?v=4" />
+    <script src="../assets/js/fx.js?v=1"></script>
+    <script src="../assets/js/event-extra.js?v=2"></script>
+      <link rel="stylesheet" href="../assets/css/account-menu.css?v=3">
+</head>
+
+<body>
+    <main class="dashboard-shell"><button class="drawer-overlay" id="drawerOverlay" aria-label="Close navigation"
+            tabindex="-1"></button>
+        <aside class="dash-sidebar" id="dashSidebar">
+            <div class="side-brand-row"><a class="side-brand" href="../index.html"><img src="../assets/logo.svg"
+                        alt="UniVibe"></a><button class="drawer-close" id="drawerClose" type="button"
+                    aria-label="Close navigation">×</button></div>
+            <nav class="side-nav">
+                <div class="nav-caption">MY CAMPUS</div><a class="active" href="student-dashboard.html"
+                    title="Dashboard"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><span>Dashboard</span></a><a href="events.html"
+                    title="Discover events"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/></svg></span><span>Explore events</span></a><a
+                    href="#myRegistrations" title="My registrations"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9a2 2 0 0 0 0 6v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a2 2 0 0 1 0-6V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z"/><path d="M14 5v14" stroke-dasharray="2 3"/></svg></span><span>My
+                        registrations</span></a>
+                <div class="nav-caption nav-caption-spaced">COMMUNITY</div><a href="#suggestEvent"
+                    title="Suggest an event"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span><span>Add / Suggest event</span></a><a
+                    href="#studentAnnouncements" title="Campus announcements"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 9h18c0-1-3-2-3-9"/><path d="M10.5 21a2 2 0 0 0 3 0"/></svg></span><span>Announcements</span></a>
+                <div class="nav-caption nav-caption-spaced">ACCOUNT</div><a href="profile.html" title="My profile"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span><span>Profile</span></a><a href="../index.html"
+                    title="Visit UniVibe site"><span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span>Visit UniVibe site</span></a>
+            </nav>
+            <div class="side-user profile-bottom">
+                <div class="avatar" aria-hidden="true">👤</div>
+                <div class="profile-bottom-copy"><strong id="sideUserName">Student</strong><small>Student
+                        account</small></div><a class="profile-shortcut" href="profile.html" aria-label="Open profile"
+                    title="Open profile">↗</a>
+            </div><button id="logoutBtn" class="side-logout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5M21 12H9"/></svg><span>Logout</span></button>
+        </aside>
+        <div class="dash-main">
+            <div class="dash-mobilebar"><button id="drawerToggle" class="menu-trigger" type="button"
+                    aria-label="Open dashboard navigation" aria-expanded="false" aria-controls="dashSidebar"><span
+                        class="hamburger-lines">☰</span></button>
+                <div class="toolbar-title"><strong>UniVibe</strong><span>Student workspace</span></div><div data-account-menu></div>
+            </div>
+            <div class="dash-head student-hero">
+                <div><span class="eyebrow">YOUR CAMPUS SPACE</span>
+                    <h1 class="section-title">Student dashboard</h1>
+                    <p id="studentWelcome" class="muted">Loading your dashboard…</p>
+                </div><a class="btn btn-primary" href="events.html">Explore events →</a>
+            </div>
+            <div id="studentAlert" class="alert"></div>
+            <div class="dashboard-tip"><span>✦</span>
+                <div><strong>Your next campus memory starts here.</strong><small>Discover events, keep track of
+                        registrations, or share an idea with your community.</small></div><a href="events.html">Browse
+                    events →</a>
+            </div>
+            <div id="studentStats" class="stats-grid"></div>
+            <div class="dash-columns">
+                <section class="panel" id="myRegistrations">
+                    <div class="panel-head">
+                        <h2>My registrations</h2><a href="events.html">Discover more →</a>
+                    </div>
+                    <div id="myRegistrationsList">
+                        <div class="empty">Loading registrations…</div>
+                    </div>
+                </section>
+                <section class="panel">
+                    <div class="panel-head">
+                        <h2>Announcements & notifications</h2>
+                    </div>
+                    <div id="studentNotifications"></div>
+                    <div id="studentAnnouncements">
+                        <div class="empty">Loading announcements…</div>
+                    </div>
+                </section>
+            </div>
+            <section class="panel" id="savedEvents">
+                <div class="panel-head"><div><span class="eyebrow">YOUR LIST</span><h2>Saved events</h2></div></div>
+                <div id="savedEventsList"><div class="empty">Loading…</div></div>
+              </section>
+              <section class="panel suggest-panel" id="suggestEvent">
+                <div class="panel-head">
+                    <div><span class="eyebrow">COMMUNITY IDEAS</span>
+                        <h2>Suggest a campus event</h2>
+                        <p class="muted">Have an idea? Send it to the UniVibe team. Approved suggestions become public
+                            events.</p>
+                    </div>
+                </div>
+                <form id="suggestEventForm">
+                    <div class="two-fields">
+                        <div class="field"><label>Event title</label><input name="title" required
+                                placeholder="e.g. Photography walk"></div>
+                        <div class="field"><label>Category</label><select name="category">
+                                <option>Technology</option>
+                                <option>Cultural</option>
+                                <option>Workshop</option>
+                                <option>Competition</option>
+                                <option>Sports</option>
+                                <option>Seminar</option>
+                            </select></div>
+                    </div>
+                    <div class="two-fields">
+                        <div class="field"><label>Proposed date</label><input type="date" name="event_date"
+                                min="2026-11-17" required></div>
+                        <div class="field"><label>Suggested venue</label><input name="venue" required
+                                placeholder="Campus auditorium"></div>
+                    </div>
+                    <div class="field"><label>What's the event about?</label><textarea name="description" required
+                            placeholder="Share a few details..."></textarea></div><button class="btn btn-primary">Submit
+                        suggestion</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    <script src="../assets/js/shared.js"></script>
+    <script src="../assets/js/account-menu.js?v=1"></script>
+    <script src="../assets/vendor/chart.umd.js"></script>
+    <script src="../assets/js/charts.js?v=2"></script>
+    <script src="../assets/js/student-dashboard.js"></script>
+    <script src="../assets/js/drawer.js"></script>
+</body>
+
+</html>

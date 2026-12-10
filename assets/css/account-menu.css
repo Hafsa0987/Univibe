@@ -1,0 +1,32 @@
+.uv-acct{position:relative;display:inline-block;font-family:"DM Sans",system-ui,sans-serif}
+.uv-acct .uv-acct-btn{background:#fff!important;color:#14233a!important;box-shadow:none;display:inline-flex;align-items:center;gap:10px;padding:5px 12px 5px 5px;border:1px solid #dbe5f4;background:#fff;color:#14233a;border-radius:999px;cursor:pointer;font:700 14px/1 "DM Sans",sans-serif;transition:box-shadow .2s,border-color .2s,background .2s}
+.uv-acct .uv-acct-btn:hover,.uv-acct .uv-acct-btn[aria-expanded="true"]{background:#f5f8ff!important;border-color:#9db9f3;box-shadow:0 6px 18px rgba(37,99,235,.14);transform:none}
+.uv-acct-btn:focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:2px}
+.uv-acct-av{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;font:800 13px/1 "Manrope","DM Sans",sans-serif;letter-spacing:.3px;flex:none}
+.uv-acct-av-lg{width:46px;height:46px;font-size:16px}
+.uv-acct-name{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.uv-acct-chev{width:16px;height:16px;color:#64748b;flex:none;transition:transform .2s}
+.uv-acct-btn[aria-expanded="true"] .uv-acct-chev{transform:rotate(180deg)}
+.uv-acct-menu{position:absolute;right:0;top:calc(100% + 10px);z-index:1000;width:280px;padding:8px;border-radius:16px;background:#fff;border:1px solid #e3ebf7;box-shadow:0 22px 50px rgba(15,35,80,.18);animation:uvAcctIn .16s ease-out}
+.uv-acct-menu[hidden]{display:none}
+@keyframes uvAcctIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.uv-acct-head{display:flex;align-items:center;gap:12px;padding:12px 12px 14px;margin-bottom:6px;border-bottom:1px solid #edf1f8}
+.uv-acct-head div{min-width:0}
+.uv-acct-head strong{display:block;color:#14233a;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.uv-acct-head small{display:block;color:#64748b;font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.uv-acct-head em{display:inline-block;margin-top:6px;padding:2px 9px;border-radius:999px;background:#eaf1ff;color:#1d4ed8;font:700 11px/1.6 "DM Sans",sans-serif;font-style:normal}
+.uv-acct-menu a,.uv-acct .uv-acct-out{box-shadow:none!important;transform:none!important;display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;border:0;border-radius:10px;background:transparent!important;color:#26364d;font:600 14px/1.2 "DM Sans",sans-serif;text-align:left;text-decoration:none;cursor:pointer}
+.uv-acct-menu svg{width:18px;height:18px;flex:none}
+.uv-acct-menu a:hover,.uv-acct-menu a:focus-visible{background:#f1f5fd!important;color:#1d4ed8;outline:none}
+.uv-acct-sep{height:1px;margin:6px 4px;background:#edf1f8}
+.uv-acct .uv-acct-out{color:#c0392b!important}.uv-acct .uv-acct-out:hover,.uv-acct .uv-acct-out:focus-visible{background:#fdeeee!important;outline:none}
+.dash-mobilebar [data-account-menu]{margin-left:auto}
+.dash-mobilebar .uv-acct-name{max-width:90px}
+@media(max-width:520px){.uv-acct-name{display:none}.uv-acct-btn{padding-right:9px}.uv-acct-menu{width:min(280px,calc(100vw - 32px))}}
+html[data-theme="dark"] .uv-acct .uv-acct-btn{background:#13213b!important;border-color:#2a3c5e;color:#e8eefb!important}
+html[data-theme="dark"] .uv-acct-menu{background:#13213b;border-color:#2a3c5e;box-shadow:0 22px 50px rgba(0,0,0,.5)}
+html[data-theme="dark"] .uv-acct-head{border-color:#2a3c5e}html[data-theme="dark"] .uv-acct-head strong{color:#f1f5ff}
+html[data-theme="dark"] .uv-acct-head small{color:#9db0cf}html[data-theme="dark"] .uv-acct-head em{background:#1d3566;color:#a9c6ff}
+html[data-theme="dark"] .uv-acct-menu a,html[data-theme="dark"] .uv-acct-out{color:#d6e2f7}
+html[data-theme="dark"] .uv-acct-menu a:hover{background:#1c2f52!important;color:#fff}
+html[data-theme="dark"] .uv-acct-sep{background:#2a3c5e}html[data-theme="dark"] .uv-acct .uv-acct-out{color:#ff8f86!important}html[data-theme="dark"] .uv-acct .uv-acct-out:hover{background:#3a1f28!important}

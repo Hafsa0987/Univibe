@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment & secrets
+.env
+
+# User uploads (keep the folder and its .htaccess)
+assets/uploads/event-posters/*
+!assets/uploads/event-posters/.htaccess
+
+# Dev-only diagnostics
+backend/tools/envtest.php

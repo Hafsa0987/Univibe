@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Account | UniVibe</title>
+    <link rel="stylesheet" href="../assets/css/shared.css?v=3" />
+    <link rel="stylesheet" href="../assets/css/dashboard.css" />
+    <link rel="icon" type="image/svg+xml" href="../assets/logo.svg" />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="stylesheet" href="../assets/css/fx.css?v=7" />
+    <link rel="stylesheet" href="../assets/css/dark.css?v=4" />
+    <link rel="stylesheet" href="../assets/css/account-menu.css?v=3" />
+    <link rel="stylesheet" href="../assets/css/profile-page.css?v=2" />
+    <script src="../assets/js/fx.js?v=1"></script>
+  </head>
+  <body class="uv-prof-body">
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="UniVibe" /></a>
+        <nav class="nav-links">
+          <a href="../index.html">Home</a><a href="events.html">Events</a><a id="navDash" href="student-dashboard.html">Dashboard</a>
+        </nav>
+        <div class="nav-actions"><div data-account-menu></div></div>
+      </div>
+    </header>
+
+    <main class="uv-prof">
+      <div class="container uv-prof-wrap">
+        <nav class="uv-prof-crumbs" aria-label="Breadcrumb"><a id="crumbDash" href="student-dashboard.html">Dashboard</a><span>/</span><b>Account</b></nav>
+
+        <section class="uv-prof-hero" aria-label="Profile summary">
+          <div class="uv-prof-avatar" id="heroAvatar">··</div>
+          <div class="uv-prof-id">
+            <h1 id="heroName">Loading…</h1>
+            <p id="heroEmail">&nbsp;</p>
+            <div class="uv-prof-tags"><span class="uv-tag uv-tag-role" id="heroRole">—</span><span class="uv-tag" id="heroSince">—</span></div>
+          </div>
+        </section>
+
+        <div id="profileAlert" class="alert" role="status"></div>
+
+        <div class="uv-prof-grid">
+          <section class="uv-card">
+            <header class="uv-card-head"><h2>Personal information</h2><p>Update how your name and contact details appear on UniVibe.</p></header>
+            <form id="profileForm" novalidate>
+              <div class="uv-row">
+                <div class="uv-field"><label for="pfName">Full name</label><input id="pfName" name="full_name" autocomplete="name" required /></div>
+                <div class="uv-field" id="uniField"><label for="pfUni">University ID</label><input id="pfUni" name="university_id" placeholder="e.g. FA22-BSE-001" /></div>
+              </div>
+              <div class="uv-row">
+                <div class="uv-field"><label for="pfPhone">Phone number <small>(optional)</small></label><input id="pfPhone" name="phone" inputmode="tel" placeholder="923001234567" autocomplete="tel" /></div>
+                <div class="uv-field"><label for="pfEmail">Email address</label><input id="pfEmail" name="email" type="email" disabled /><small class="uv-hint">Your email is your login and can’t be changed.</small></div>
+              </div>
+              <div class="uv-actions"><button class="btn btn-primary" id="saveBtn" type="submit">Save changes</button><button class="btn btn-soft" id="resetBtn" type="button">Discard</button></div>
+            </form>
+          </section>
+
+          <aside class="uv-side">
+            <section class="uv-card">
+              <header class="uv-card-head"><h2>Account details</h2></header>
+              <dl class="uv-dl">
+                <div><dt>Account type</dt><dd id="dlRole">—</dd></div>
+                <div><dt>Member since</dt><dd id="dlSince">—</dd></div>
+                <div><dt>Status</dt><dd><span class="uv-dot"></span>Active</dd></div>
+              </dl>
+            </section>
+
+            <section class="uv-card">
+              <header class="uv-card-head"><h2>Change password</h2><p>Use at least 8 characters.</p></header>
+              <form id="passwordForm" novalidate>
+                <div class="uv-field"><label for="pwCurrent">Current password</label><input id="pwCurrent" name="current_password" type="password" autocomplete="current-password" required /></div>
+                <div class="uv-field"><label for="pwNew">New password</label><input id="pwNew" name="new_password" type="password" autocomplete="new-password" minlength="8" required /></div>
+                <div class="uv-field"><label for="pwConfirm">Confirm new password</label><input id="pwConfirm" name="confirm" type="password" autocomplete="new-password" required /></div>
+                <div id="passwordAlert" class="alert" role="status"></div>
+                <div class="uv-actions"><button class="btn btn-primary" type="submit">Update password</button></div>
+              </form>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <script src="../assets/js/shared.js"></script>
+    <script src="../assets/js/account-menu.js?v=1"></script>
+    <script src="../assets/js/profile.js?v=3"></script>
+  </body>
+</html>

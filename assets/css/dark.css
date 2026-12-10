@@ -1,0 +1,343 @@
+/* UniVibe dark theme. Activated by html[data-theme="dark"] (toggle button, bottom-right). */
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+html[data-theme="dark"] body {
+  background: #0b1426 !important;
+  color: #d5e0f2 !important;
+}
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] strong,
+html[data-theme="dark"] label {
+  color: #eef3fc;
+}
+html[data-theme="dark"] p,
+html[data-theme="dark"] small,
+html[data-theme="dark"] .muted {
+  color: #9fb0cb !important;
+}
+html[data-theme="dark"] a {
+  color: inherit;
+}
+
+/* sections & surfaces */
+html[data-theme="dark"] .section,
+html[data-theme="dark"] .uv-upcoming,
+html[data-theme="dark"] .uv-campus-life,
+html[data-theme="dark"] .uv-why,
+html[data-theme="dark"] .uv-why-section,
+html[data-theme="dark"] .cta-band,
+html[data-theme="dark"] .info-section,
+html[data-theme="dark"] main,
+html[data-theme="dark"] .page-hero {
+  background: #0b1426 !important;
+}
+html[data-theme="dark"] .uv-media-section {
+  background: #0d1a30 !important;
+}
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .event-card,
+html[data-theme="dark"] .uv-ev-card,
+html[data-theme="dark"] .uv-feature-card,
+html[data-theme="dark"] .uv-media-card,
+html[data-theme="dark"] .detail-main,
+html[data-theme="dark"] .detail-side,
+html[data-theme="dark"] .info-card,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .form-card,
+html[data-theme="dark"] .auth-card,
+html[data-theme="dark"] .calendar-wrap,
+html[data-theme="dark"] .skeleton-card,
+html[data-theme="dark"] .contact-card,
+html[data-theme="dark"] .profile-card,
+html[data-theme="dark"] .org-signup-card,
+html[data-theme="dark"] .filters,
+html[data-theme="dark"] .about-card,
+html[data-theme="dark"] .value-card,
+html[data-theme="dark"] .faq-item {
+  background: #13213b !important;
+  border-color: #233556 !important;
+  color: #d5e0f2 !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28) !important;
+}
+html[data-theme="dark"] .uv-ev-body,
+html[data-theme="dark"] .event-body,
+html[data-theme="dark"] .uv-media-caption {
+  background: transparent !important;
+}
+html[data-theme="dark"] .uv-ev-card h3,
+html[data-theme="dark"] .uv-media-caption h3,
+html[data-theme="dark"] .uv-media-heading h2,
+html[data-theme="dark"] .uv-section-head h2 {
+  color: #eef3fc !important;
+}
+html[data-theme="dark"] .uv-media-heading p,
+html[data-theme="dark"] .uv-ev-meta,
+html[data-theme="dark"] .uv-media-caption p {
+  color: #9fb0cb !important;
+}
+
+/* navbar */
+html[data-theme="dark"] .topbar,
+html[data-theme="dark"] .navbar,
+html[data-theme="dark"] .nav-shell {
+  background: rgba(15, 28, 52, 0.92) !important;
+  border-color: #233556 !important;
+}
+html[data-theme="dark"] .topbar a,
+html[data-theme="dark"] .navbar a {
+  color: #d5e0f2;
+}
+html[data-theme="dark"] .topbar .brand img,
+html[data-theme="dark"] .brand img {
+  filter: brightness(0) invert(1);
+}
+html[data-theme="dark"] .btn-outline,
+html[data-theme="dark"] .btn-soft {
+  background: #1a2c4d !important;
+  color: #cfe0ff !important;
+  border-color: #2d4270 !important;
+}
+
+/* forms & tables */
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] .search-input {
+  background: #0f1c33 !important;
+  border-color: #2a3f68 !important;
+  color: #e5edfb !important;
+}
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #7487a6;
+}
+html[data-theme="dark"] table th {
+  background: #182a4a !important;
+  color: #b7c7e3 !important;
+}
+html[data-theme="dark"] table td {
+  border-color: #233556 !important;
+  color: #d5e0f2;
+}
+html[data-theme="dark"] .table-wrap:has(table) {
+  border-color: #233556 !important;
+}
+html[data-theme="dark"] table tbody tr:hover td {
+  background: #182a4a !important;
+}
+
+/* dashboards */
+html[data-theme="dark"] main.dashboard-shell {
+  background: #0b1426 !important;
+}
+html[data-theme="dark"] .dash-mobilebar {
+  background: rgba(15, 28, 52, 0.92) !important;
+  border-color: #233556 !important;
+}
+html[data-theme="dark"] .toolbar-title strong {
+  color: #eef3fc !important;
+}
+html[data-theme="dark"] .stat-card strong,
+html[data-theme="dark"] .panel-head h2 {
+  color: #eef3fc !important;
+}
+html[data-theme="dark"] .stat-card span {
+  color: #9fb0cb !important;
+}
+html[data-theme="dark"] .panel-head {
+  border-color: #233556 !important;
+}
+html[data-theme="dark"] .dashboard-tip {
+  background: linear-gradient(100deg, #15305f, #13213b 70%) !important;
+  border-color: #27427a !important;
+}
+html[data-theme="dark"] .admin-quicknav,
+html[data-theme="dark"] .business-tabs {
+  background: #13213b !important;
+  border-color: #233556 !important;
+}
+html[data-theme="dark"] .admin-quicknav a,
+html[data-theme="dark"] .business-tabs button {
+  background: #1a2c4d !important;
+  color: #b7c7e3 !important;
+}
+html[data-theme="dark"] .business-tabs button.active {
+  background: #2563eb !important;
+  color: #fff !important;
+}
+html[data-theme="dark"] .registration-row,
+html[data-theme="dark"] .announcement-row,
+html[data-theme="dark"] .suggestion-row,
+html[data-theme="dark"] .admin-event,
+html[data-theme="dark"] .org-list-row,
+html[data-theme="dark"] .rev {
+  border-color: #233556 !important;
+}
+html[data-theme="dark"] .registration-row:hover,
+html[data-theme="dark"] .admin-event:hover,
+html[data-theme="dark"] .org-list-row:hover {
+  background: #182a4a !important;
+}
+html[data-theme="dark"] .empty {
+  background: #101e37 !important;
+  border-color: #2a3f68 !important;
+  color: #9fb0cb !important;
+}
+html[data-theme="dark"] .integration-panel {
+  background: #101e37 !important;
+  border-color: #233556 !important;
+}
+html[data-theme="dark"] .publish-tips li {
+  border-color: #233556;
+}
+html[data-theme="dark"] .rev-form {
+  background: #101e37;
+}
+html[data-theme="dark"] .tag,
+html[data-theme="dark"] .status-pill {
+  background: #1a2c4d;
+  color: #cfe0ff;
+}
+
+/* event details & extras */
+html[data-theme="dark"] .ev-btn,
+html[data-theme="dark"] .save-btn.inline-btn {
+  background: #13213b !important;
+  border-color: #2d4270 !important;
+  color: #cfe0ff !important;
+}
+html[data-theme="dark"] .ev-menu-list {
+  background: #13213b;
+  border-color: #233556;
+}
+html[data-theme="dark"] .ev-menu-list a,
+html[data-theme="dark"] .ev-menu-list button {
+  color: #cfe0ff;
+}
+html[data-theme="dark"] .ev-menu-list a:hover,
+html[data-theme="dark"] .ev-menu-list button:hover {
+  background: #1f3560;
+}
+html[data-theme="dark"] .ev-map,
+html[data-theme="dark"] .ev-map iframe {
+  border-color: #233556;
+  filter: invert(0.9) hue-rotate(180deg) saturate(0.8);
+}
+html[data-theme="dark"] .chip,
+html[data-theme="dark"] .cal-nav {
+  background: #13213b !important;
+  border-color: #2d4270 !important;
+  color: #cfe0ff !important;
+}
+html[data-theme="dark"] .chip.on {
+  background: #2563eb !important;
+  color: #fff !important;
+}
+html[data-theme="dark"] .view-toggle {
+  background: #13213b;
+}
+html[data-theme="dark"] .cal-cell {
+  background: #101e37;
+  border-color: #233556;
+}
+html[data-theme="dark"] .cal-cell.today {
+  background: #152d57;
+  border-color: #3b82f6;
+}
+html[data-theme="dark"] .cal-num {
+  color: #b7c7e3;
+}
+html[data-theme="dark"] .ticket,
+html[data-theme="dark"] .ticket-qr svg {
+  background: #fff;
+}
+html[data-theme="dark"] .skeleton-card i,
+html[data-theme="dark"] .skeleton-card b {
+  background: linear-gradient(100deg, #182a4a 30%, #1f3560 50%, #182a4a 70%);
+  background-size: 200% 100%;
+}
+
+/* registration dialog */
+html[data-theme="dark"] dialog.registration-dialog,
+html[data-theme="dark"] .registration-form {
+  background: #13213b !important;
+  color: #d5e0f2;
+}
+
+/* footer stays dark already; organizer signup right panel */
+html[data-theme="dark"] .org-signup-panel {
+  background: linear-gradient(180deg, #0d1a30, #0b1426) !important;
+}
+html[data-theme="dark"] .org-signup-card h1 {
+  color: #eef3fc;
+}
+html[data-theme="dark"] .org-signup-card label {
+  color: #b7c7e3;
+}
+html[data-theme="dark"] .org-back {
+  color: #9fb0cb;
+}
+html[data-theme="dark"] .org-signup-card input {
+  background: #0f1c33 !important;
+  color: #e5edfb !important;
+  border-color: #2a3f68 !important;
+}
+html[data-theme="dark"] .dashboard-tip strong,
+html[data-theme="dark"] .dashboard-tip b,
+html[data-theme="dark"] .dashboard-tip div > *:first-child {
+  color: #eef3fc !important;
+}
+html[data-theme="dark"] .dashboard-tip small {
+  color: #9fb0cb !important;
+}
+html[data-theme="dark"] .dash-mobilebar .toolbar-profile {
+  background: #1a2c4d !important;
+  color: #cfe0ff !important;
+}
+html[data-theme="dark"] .chart-box h3 {
+  color: #eef3fc;
+}
+html[data-theme="dark"] .organizer-promo,
+html[data-theme="dark"] .organizer-promo-v2 {
+  background: #0b1426 !important;
+}
+html[data-theme="dark"] .uv-why-section,
+html[data-theme="dark"] .uv-campus-life {
+  background: #0b1426 !important;
+}
+html[data-theme="dark"] .hero-floating-event {
+  background: rgba(19, 33, 59, 0.92) !important;
+}
+html[data-theme="dark"] .cta-inner {
+  background-color: #13213b;
+}
+html[data-theme="dark"] {
+  --uv-bg: #0b1426;
+}
+html[data-theme="dark"] .hero:after {
+  background: #0b1426 !important;
+}
+html[data-theme="dark"] .uv-upcoming h2,
+html[data-theme="dark"] .section h2,
+html[data-theme="dark"] .uv-why-section h2,
+html[data-theme="dark"] .uv-campus-life h2,
+html[data-theme="dark"] .uv-media-heading h2,
+html[data-theme="dark"] .uv-why-copy h2 {
+  color: #eef3fc !important;
+}
+html[data-theme="dark"] .uv-upcoming .btn-outline,
+html[data-theme="dark"] .uv-media-heading .btn {
+  background: #1a2c4d !important;
+  color: #cfe0ff !important;
+}
+html[data-theme="dark"] .section-head .btn,
+html[data-theme="dark"] .section-head a.btn {
+  background: #1a2c4d !important;
+  color: #cfe0ff !important;
+  border-color: #2d4270 !important;
+}
